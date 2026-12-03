@@ -1,0 +1,9 @@
+# Nunca subir secretos, respaldos ni inventarios completos
+.env
+*.yaml
+*.yml
+*.archive.gz
+*.sha256
+origen.json
+copia.json
+__pycache__/

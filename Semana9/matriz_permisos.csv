@@ -1,0 +1,7 @@
+identidad,base_o_coleccion,accion,previsto,observado,codigo_o_conteo,evidencia
+app08,cupos,actualizacion condicional en reserva,permitida,,,
+lectura09,asesorias,consulta positiva,permitida,,,
+lectura09,asesorias,update sin upsert,denegada,,,
+lectura09,operaciones,lectura,denegada,,,
+operador_origen,base origen,lectura y metadatos de respaldo,permitida,,,
+operador_destino,base nueva,restauracion,permitida,,,

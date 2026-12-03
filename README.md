@@ -12,6 +12,7 @@ Datos ficticios para el aprendizaje; no son registros oficiales del SENA.
 | 6 | Reportes con agregación (E06) | Pipelines R01–R04 (`$match`, `$group`, `$lookup`, fechas con zona), predicción manual vs salida, corrección de Q05 de P05 | [`Semana6/`](Semana6/) |
 | 7 | Índices y planes de ejecución (E07) | Índices simple, compuesto (ESR) y multikey; `explain("executionStats")`, equivalencia de salidas, paginación por token y regresión de R03 | [`Semana7/`](Semana7/) |
 | 8 | Servicio PyMongo con transacciones e idempotencia (E08) | Reserva y cancelación con transacción, filtro con estado esperado, índices únicos, contraste atómico con hilos, variante individual y nota de replicación, sharding y partición | [`Semana8/`](Semana8/) |
+| 9 | Permisos, respaldo y restauración, y exportación con contrato (E09) | Matriz de permisos (código 13), `mongodump`/`mongorestore` en destino vacío, inventarios comparados, CSV con contrato y manifiesto | [`Semana9/`](Semana9/) |
 
 ## Convenciones
 - Cada semana tiene `scripts/` (se ejecutan con `load(...)` en mongosh), `docs/` y `evidencias/`.
