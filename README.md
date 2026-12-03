@@ -9,6 +9,7 @@ Datos ficticios para el aprendizaje; no son registros oficiales del SENA.
 | 3 | CRUD y 10 consultas reproducibles (E03) | Scripts C01–C10, matriz de consultas, ampliación v1.1 y bitácora | [`Semana3/`](Semana3/) |
 | 4 | Validación, calidad y evolución del esquema (E04) | `$jsonSchema`, índice único, 8 pruebas, limpieza con cuarentena, migración M04_001 e import/export EJSON | [`Semana4/`](Semana4/) |
 | 5 | Cierre del Bloque 1 (P05 y C05) | Modelo P05, matriz, pruebas de calidad y plan de migración a `schema_version 2` | [`semana5/`](semana5/) |
+| 6 | Reportes con agregación (E06) | Pipelines R01–R04 (`$match`, `$group`, `$lookup`, fechas con zona), predicción manual vs salida, corrección de Q05 de P05 | [`Semana6/`](Semana6/) |
 
 ## Convenciones
 - Cada semana tiene `scripts/` (se ejecutan con `load(...)` en mongosh), `docs/` y `evidencias/`.

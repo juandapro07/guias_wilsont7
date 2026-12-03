@@ -52,7 +52,7 @@ print("\n====================================================================");
 print("Q05: Asesorías programadas de ASESOR-01; ID y fecha; orden por fecha e ID");
 print("====================================================================");
 printjson(A.find(
-  { dataset: dsP05, estado: "programada", asesor_codigo: "AS-01" },
+  { dataset: dsP05, estado: "programada", asesor_codigo: "ASESOR-01" }, // Corregido en S06: antes "AS-01" (devolvía 0)
   { _id: 1, fecha_programada: 1 }
 ).sort({ fecha_programada: 1, _id: 1 }).toArray());
 
