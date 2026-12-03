@@ -1,7 +1,16 @@
-# Semana 5: Cierre del Bloque 1 - Unidad de Emprendimiento (P05 y C05)
+# Bases de Datos NoSQL (MongoDB) · Unidad de Emprendimiento SENA
+**Aprendiz:** Juan Daniel Paniagua · **Programa:** ADSO · **Instructor:** Wilson Castro Gil
+Datos ficticios para el aprendizaje; no son registros oficiales del SENA.
 
-Este directorio contiene la consolidación del Bloque 1 de Bases de Datos NoSQL, implementando el modelo documental, las operaciones CRUD, las 10 consultas reproducibles, el esquema de validación estricto, índices únicos y el plan de migración a `schema_version 2`.
+| Semana | Tema | Evidencia | Carpeta |
+|---|---|---|---|
+| 1 | Diagnóstico NoSQL: JSON, filtros y comparación con SQL | Matriz de modelos, consultas y reglas, capturas de mongosh | [`Semana1/`](Semana1/) |
+| 2 | Modelo documental v1, semilla y verificación | Modelo, diccionario, integridad, decisiones y patrones de acceso | [`Semana2/`](Semana2/) |
+| 3 | CRUD y 10 consultas reproducibles (E03) | Scripts C01–C10, matriz de consultas, ampliación v1.1 y bitácora | [`Semana3/`](Semana3/) |
+| 4 | Validación, calidad y evolución del esquema (E04) | `$jsonSchema`, índice único, 8 pruebas, limpieza con cuarentena, migración M04_001 e import/export EJSON | [`Semana4/`](Semana4/) |
+| 5 | Cierre del Bloque 1 (P05 y C05) | Modelo P05, matriz, pruebas de calidad y plan de migración a `schema_version 2` | [`semana5/`](semana5/) |
 
-## Estructura de la Carpeta
-- `docs/`: Contiene el modelo de datos (`modelo_p05.md`), la matriz de consultas (`matriz_p05.md`), las pruebas de calidad (`pruebas_calidad_p05.md`) y las respuestas de la comprobación individual (`respuestas_c05.md`).
-- `scripts/`: Contiene los scripts ejecutables para la minibase C05 (`01_preparar_c05.js`) y el catálogo de consultas P05 (`02_consultas_p05.js`).
+## Convenciones
+- Cada semana tiene `scripts/` (se ejecutan con `load(...)` en mongosh), `docs/` y `evidencias/`.
+- Base de práctica: `emprendimiento_sena_lab`. Cada semana usa sus propias colecciones (`s03_*`, `s04_*`...) y su `dataset`.
+- Las contraseñas no se guardan en el repositorio; la conexión usa contraseña interactiva.

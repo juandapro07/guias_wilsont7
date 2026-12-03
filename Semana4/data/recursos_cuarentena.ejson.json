@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "REC-004",
+    "motivo": "codigo_inventario null; sin soporte que permita asignar una placa",
+    "estado_revision": "pendiente_soporte",
+    "responsable": "Juan Daniel Paniagua",
+    "fecha_decision": {
+      "$date": "2026-12-03T00:00:00Z"
+    },
+    "documento_original": {
+      "_id": "REC-004",
+      "dataset": "S04_UE_V1",
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "codigo_inventario": null,
+      "nombre": "Portátil de prototipado",
+      "estado": "disponible",
+      "cantidad": {
+        "$numberInt": "1"
+      },
+      "valor_cop": {
+        "$numberDecimal": "2400000.00"
+      },
+      "fecha_adquisicion": {
+        "$date": "2026-08-03T15:00:00Z"
+      },
+      "iniciativa_id": null
+    }
+  },
+  {
+    "_id": "REC-005",
+    "motivo": "fecha_adquisicion \"31/02/2026\" imposible; no hay fecha comprobada",
+    "estado_revision": "pendiente_soporte",
+    "responsable": "Juan Daniel Paniagua",
+    "fecha_decision": {
+      "$date": "2026-12-03T00:00:00Z"
+    },
+    "documento_original": {
+      "_id": "REC-005",
+      "dataset": "S04_UE_V1",
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "codigo_inventario": "INV-UE-005",
+      "nombre": "Portátil de prototipado",
+      "estado": "disponible",
+      "cantidad": {
+        "$numberInt": "1"
+      },
+      "valor_cop": {
+        "$numberDecimal": "2400000.00"
+      },
+      "fecha_adquisicion": "31/02/2026",
+      "iniciativa_id": null
+    }
+  },
+  {
+    "_id": "REC-006",
+    "motivo": "codigo_inventario ausente; sin soporte que permita asignar una placa",
+    "estado_revision": "pendiente_soporte",
+    "responsable": "Juan Daniel Paniagua",
+    "fecha_decision": {
+      "$date": "2026-12-03T00:00:00Z"
+    },
+    "documento_original": {
+      "_id": "REC-006",
+      "dataset": "S04_UE_V1",
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "nombre": "Portátil de prototipado",
+      "estado": "disponible",
+      "cantidad": {
+        "$numberInt": "1"
+      },
+      "valor_cop": {
+        "$numberDecimal": "2400000.00"
+      },
+      "fecha_adquisicion": {
+        "$date": "2026-08-03T15:00:00Z"
+      },
+      "iniciativa_id": null
+    }
+  }
+]
